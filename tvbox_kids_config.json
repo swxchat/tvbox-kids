@@ -4,7 +4,7 @@
       "key": "kids_whitelist",
       "name": "儿童成长白名单库",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/swxchat/tvbox-kids@main/lib/drpy2.min.js",
+      "api": "https://cdn.jsdelivr.net/gh/swxchat/tvbox-kids@main/lib/drpy2_v7.min.js",
       "ext": "https://cdn.jsdelivr.net/gh/swxchat/tvbox-kids@main/kids_drpy.js",
       "searchable": 1,
       "quickSearch": 0,
